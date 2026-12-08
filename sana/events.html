@@ -41,14 +41,29 @@
     </header>
     <nav id="navigation" class="nav">
         <ul>
-            <li class="active" aria-current="page"><a href="./home.html">Home</a></li>
+            <li><a href="./index.html">Home</a></li>
             <li><a href="./about.html">About Us</a></li>
             <li><a href="./services.html">Services</a></li>
-            <li><a href="./events.html">Events & Tours</a></li>
+            <li class="active" aria-current="page"><a href="./events.html">Events & Tours</a></li>
             <li><a href="./contact.html">Contacts</a></li>
         </ul>
     </nav>
-    <main>
+    <main class="events-page">
+        <header class="page-heading">
+            <h1>Events &amp; Tours</h1>
+            <p>Discover upcoming experiences and guided journeys across Western Uganda.</p>
+        </header>
+        <p class="data-note" data-company-note></p>
+        <section class="data-section" aria-labelledby="tours-heading">
+            <h2 id="tours-heading">Upcoming Tours</h2>
+            <div class="experience-grid" data-upcoming-tours aria-live="polite"></div>
+            <p class="data-error" data-tours-error role="status" hidden></p>
+        </section>
+        <section class="data-section" aria-labelledby="events-heading">
+            <h2 id="events-heading">Upcoming Events</h2>
+            <div class="experience-grid" data-upcoming-events aria-live="polite"></div>
+            <p class="data-error" data-events-error role="status" hidden></p>
+        </section>
     </main>
 <footer>
     <div class="footer-content"> 

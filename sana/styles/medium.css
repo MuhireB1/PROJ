@@ -1,0 +1,55 @@
+@media (min-width: 38rem) {
+    .footer-content {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .footer-bottom {
+        grid-column: 1 / -1;
+    }
+
+    .hero {
+        display: grid;
+        flex-direction: initial;
+        min-height: 34rem;
+        height: min(78svh, 48rem);
+        align-items: center;
+    }
+
+    .hero picture {
+        position: absolute;
+        inset: 0;
+        height: 100%;
+    }
+
+    .hero picture img {
+        position: absolute;
+        inset: 0;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    .hero-overlay {
+        position: absolute;
+        inset: 0;
+        display: block;
+        background: linear-gradient(90deg, rgba(5, 20, 38, 0.82), rgba(5, 20, 38, 0.22) 78%),
+            linear-gradient(0deg, rgba(5, 20, 38, 0.42), transparent 70%);
+    }
+
+    .hero-content {
+        width: min(100% - 2rem, var(--content-width));
+        margin: 0 auto;
+        padding: 4rem 1.5rem;
+        background: transparent;
+    }
+
+    .hero picture img {
+        object-position: 58% center;
+    }
+
+    .values-grid,
+    .destination-grid,
+    .experience-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}

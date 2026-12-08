@@ -1,0 +1,608 @@
+{
+    "company": {
+        "name": "Western Uganda Tours & Events",
+        "region": "Western Uganda",
+        "currency": "UGX",
+        "content_note": "Demonstration dataset. All travel fees and class prices are illustrative estimates, not verified operator quotations. Confirm current park fees, permits, transport, accommodation, access conditions and availability before publishing or accepting bookings."
+    },
+    "tourism_places": [
+        {
+            "id": 1,
+            "name": "Queen Elizabeth National Park",
+            "location": "Kasese, Rubirizi and Rukungiri districts, Western Uganda",
+            "category": "Wildlife Safari",
+            "description": "Explore savannah plains, crater lakes and the Kazinga Channel, with opportunities to see elephants, buffaloes, hippos and diverse birdlife.",
+            "highlights": [
+                "Game drives",
+                "Kazinga Channel boat cruise",
+                "Tree-climbing lions in the Ishasha sector",
+                "Bird watching"
+            ],
+            "is_hot": true,
+            "popularity_label": "Top safari destination",
+            "image": "images/places/queen-elizabeth-national-park.webp",
+            "image_alt": "Image of Queen Elizabeth National Park",
+            "travel_fee_ugx": 450000,
+            "travel_classes": [
+                {
+                    "name": "Standard",
+                    "price_ugx": 450000,
+                    "includes": [
+                        "Shared transport",
+                        "Driver-guide",
+                        "Bottled water"
+                    ]
+                },
+                {
+                    "name": "Comfort",
+                    "price_ugx": 650000,
+                    "includes": [
+                        "Private vehicle",
+                        "Professional guide",
+                        "Boat-cruise coordination",
+                        "Refreshments"
+                    ]
+                },
+                {
+                    "name": "Premium",
+                    "price_ugx": 950000,
+                    "includes": [
+                        "Private 4x4 safari vehicle",
+                        "Dedicated guide",
+                        "Flexible itinerary",
+                        "Refreshments"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": 2,
+            "name": "Bwindi Impenetrable National Park",
+            "location": "Kanungu and Kisoro districts, Southwestern Uganda",
+            "category": "Gorilla Trekking & Rainforest",
+            "description": "Visit a remarkable montane rainforest known for endangered mountain gorillas, rich biodiversity and guided forest experiences.",
+            "highlights": [
+                "Mountain gorilla trekking",
+                "Guided nature walks",
+                "Bird watching",
+                "Batwa cultural experiences"
+            ],
+            "is_hot": true,
+            "popularity_label": "Bucket-list experience",
+            "image": "images/places/bwindi-impenetrable-national-park.webp",
+            "image_alt": "Image of Bwindi Impenetrable National Park",
+            "travel_fee_ugx": 700000,
+            "travel_classes": [
+                {
+                    "name": "Standard",
+                    "price_ugx": 700000,
+                    "includes": [
+                        "Shared transport",
+                        "Local tour host",
+                        "Bottled water"
+                    ]
+                },
+                {
+                    "name": "Comfort",
+                    "price_ugx": 950000,
+                    "includes": [
+                        "Private transport",
+                        "Professional guide",
+                        "Refreshments"
+                    ]
+                },
+                {
+                    "name": "Premium",
+                    "price_ugx": 1350000,
+                    "includes": [
+                        "Private 4x4 transport",
+                        "Dedicated guide",
+                        "Flexible itinerary",
+                        "Refreshments"
+                    ]
+                }
+            ],
+            "booking_note": "Gorilla trekking permits, accommodation and park fees may be additional. Confirm availability and current rates with the Uganda Wildlife Authority."
+        },
+        {
+            "id": 3,
+            "name": "Murchison Falls National Park",
+            "location": "Northwestern Uganda, including parts of Buliisa, Nwoya, Kiryandongo and Masindi districts",
+            "category": "Waterfalls & Wildlife Safari",
+            "description": "Experience the Nile as it squeezes through a narrow gorge before plunging into the river below, surrounded by varied wildlife habitats.",
+            "highlights": [
+                "Top of the Falls viewpoint",
+                "Nile boat cruise",
+                "Game drives",
+                "Bird watching"
+            ],
+            "is_hot": true,
+            "popularity_label": "Iconic adventure",
+            "image": "images/places/murchison-falls-national-park.webp",
+            "image_alt": "Image of Murchison Falls National Park",
+            "travel_fee_ugx": 550000,
+            "travel_classes": [
+                {
+                    "name": "Standard",
+                    "price_ugx": 550000,
+                    "includes": [
+                        "Shared transport",
+                        "Driver-guide",
+                        "Bottled water"
+                    ]
+                },
+                {
+                    "name": "Comfort",
+                    "price_ugx": 780000,
+                    "includes": [
+                        "Private transport",
+                        "Safari guide",
+                        "Refreshments"
+                    ]
+                },
+                {
+                    "name": "Premium",
+                    "price_ugx": 1150000,
+                    "includes": [
+                        "Private 4x4 vehicle",
+                        "Dedicated guide",
+                        "Flexible itinerary",
+                        "Refreshments"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": 4,
+            "name": "Lake Bunyonyi",
+            "location": "Kabale and Rubanda districts, Southwestern Uganda",
+            "category": "Lake & Relaxation",
+            "description": "Relax beside a scenic highland lake dotted with islands and surrounded by terraced hills.",
+            "highlights": [
+                "Canoe and boat trips",
+                "Island visits",
+                "Bird watching",
+                "Lakeside relaxation"
+            ],
+            "is_hot": true,
+            "popularity_label": "Popular getaway",
+            "image": "images/places/lake-bunyonyi.webp",
+            "image_alt": "Image of Lake Bunyonyi",
+            "travel_fee_ugx": 220000,
+            "travel_classes": [
+                {
+                    "name": "Standard",
+                    "price_ugx": 220000,
+                    "includes": [
+                        "Shared transport",
+                        "Local host",
+                        "Bottled water"
+                    ]
+                },
+                {
+                    "name": "Comfort",
+                    "price_ugx": 340000,
+                    "includes": [
+                        "Private transport",
+                        "Boat excursion",
+                        "Refreshments"
+                    ]
+                },
+                {
+                    "name": "Premium",
+                    "price_ugx": 520000,
+                    "includes": [
+                        "Private transport",
+                        "Private boat experience",
+                        "Dedicated host",
+                        "Flexible schedule"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": 5,
+            "name": "Kibale National Park",
+            "location": "Kabarole and Kamwenge districts, Western Uganda",
+            "category": "Primate Tracking & Forest",
+            "description": "Discover a tropical forest celebrated for chimpanzees and a wide variety of other primates.",
+            "highlights": [
+                "Chimpanzee tracking",
+                "Guided forest walks",
+                "Bird watching",
+                "Bigodi Wetland Sanctuary nearby"
+            ],
+            "is_hot": true,
+            "popularity_label": "Primate experience",
+            "image": "images/places/kibale-national-park.webp",
+            "image_alt": "Image of Kibale National Park",
+            "travel_fee_ugx": 380000,
+            "travel_classes": [
+                {
+                    "name": "Standard",
+                    "price_ugx": 380000,
+                    "includes": [
+                        "Shared transport",
+                        "Tour host",
+                        "Bottled water"
+                    ]
+                },
+                {
+                    "name": "Comfort",
+                    "price_ugx": 550000,
+                    "includes": [
+                        "Private transport",
+                        "Professional guide",
+                        "Refreshments"
+                    ]
+                },
+                {
+                    "name": "Premium",
+                    "price_ugx": 820000,
+                    "includes": [
+                        "Private 4x4 transport",
+                        "Dedicated guide",
+                        "Flexible itinerary",
+                        "Refreshments"
+                    ]
+                }
+            ],
+            "booking_note": "Chimpanzee permits and park fees may be additional. Confirm current permit requirements and rates before booking."
+        },
+        {
+            "id": 6,
+            "name": "Rwenzori Mountains National Park",
+            "location": "Kasese, Bundibugyo and Ntoroko districts, Western Uganda",
+            "category": "Mountain Hiking & Adventure",
+            "description": "Take on dramatic mountain scenery, glacial valleys and high-altitude trekking routes in the Mountains of the Moon.",
+            "highlights": [
+                "Guided mountain trekking",
+                "Nature walks",
+                "Alpine scenery",
+                "Photography"
+            ],
+            "is_hot": true,
+            "popularity_label": "Adventure favourite",
+            "image": "images/places/rwenzori-mountains-national-park.webp",
+            "image_alt": "Image of the Rwenzori Mountains",
+            "travel_fee_ugx": 600000,
+            "travel_classes": [
+                {
+                    "name": "Standard",
+                    "price_ugx": 600000,
+                    "includes": [
+                        "Shared transport",
+                        "Trek coordination",
+                        "Bottled water"
+                    ]
+                },
+                {
+                    "name": "Comfort",
+                    "price_ugx": 850000,
+                    "includes": [
+                        "Private transport",
+                        "Trek guide",
+                        "Refreshments"
+                    ]
+                },
+                {
+                    "name": "Premium",
+                    "price_ugx": 1250000,
+                    "includes": [
+                        "Private transport",
+                        "Dedicated trek support",
+                        "Flexible itinerary",
+                        "Refreshments"
+                    ]
+                }
+            ],
+            "booking_note": "Multi-day trekking, park fees, porters, equipment and accommodation may be priced separately."
+        },
+        {
+            "id": 7,
+            "name": "Lake Mburo National Park",
+            "location": "Kiruhura District, Western Uganda",
+            "category": "Wildlife & Nature",
+            "description": "Enjoy an accessible savannah and wetland park known for zebras, impalas, elands and relaxed safari experiences.",
+            "highlights": [
+                "Game drives",
+                "Boat trips",
+                "Guided walking safaris",
+                "Horseback safaris with approved operators"
+            ],
+            "is_hot": false,
+            "popularity_label": "Great short safari",
+            "image": "images/places/lake-mburo-national-park.webp",
+            "image_alt": "Image of Lake Mburo National Park",
+            "travel_fee_ugx": 280000,
+            "travel_classes": [
+                {
+                    "name": "Standard",
+                    "price_ugx": 280000,
+                    "includes": [
+                        "Shared transport",
+                        "Driver-guide",
+                        "Bottled water"
+                    ]
+                },
+                {
+                    "name": "Comfort",
+                    "price_ugx": 420000,
+                    "includes": [
+                        "Private transport",
+                        "Safari guide",
+                        "Refreshments"
+                    ]
+                },
+                {
+                    "name": "Premium",
+                    "price_ugx": 650000,
+                    "includes": [
+                        "Private safari vehicle",
+                        "Dedicated guide",
+                        "Flexible itinerary",
+                        "Refreshments"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": 8,
+            "name": "Amabere Ga Nyina Mwiru Caves",
+            "location": "Near Fort Portal City, Kabarole District, Western Uganda",
+            "category": "Caves & Cultural Heritage",
+            "description": "Explore a distinctive cultural and geological site associated with local legends, caves and nearby crater-lake scenery.",
+            "highlights": [
+                "Guided cave visit",
+                "Local cultural stories",
+                "Nature walk",
+                "Nearby crater-lake viewpoints"
+            ],
+            "is_hot": false,
+            "popularity_label": "Cultural hidden gem",
+            "image": "images/places/amabere-ga-nyina-mwiru.webp",
+            "image_alt": "Image of Amabere Ga Nyina Mwiru caves",
+            "travel_fee_ugx": 90000,
+            "travel_classes": [
+                {
+                    "name": "Standard",
+                    "price_ugx": 90000,
+                    "includes": [
+                        "Local transport",
+                        "Site guide"
+                    ]
+                },
+                {
+                    "name": "Comfort",
+                    "price_ugx": 150000,
+                    "includes": [
+                        "Private transport",
+                        "Local guide",
+                        "Refreshments"
+                    ]
+                },
+                {
+                    "name": "Premium",
+                    "price_ugx": 240000,
+                    "includes": [
+                        "Private transport",
+                        "Dedicated guide",
+                        "Nearby scenic stops"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": 9,
+            "name": "Sempaya Hot Springs",
+            "location": "Semuliki National Park, Bundibugyo District, Western Uganda",
+            "category": "Geothermal & Nature",
+            "description": "Visit the famous hot springs in the Semuliki Valley and learn about the area's natural features and cultural stories.",
+            "highlights": [
+                "Guided hot-springs visit",
+                "Nature trails",
+                "Bird watching",
+                "Semuliki Valley scenery"
+            ],
+            "is_hot": true,
+            "popularity_label": "Unique natural attraction",
+            "image": "images/places/sempaya-hot-springs.webp",
+            "image_alt": "Image of Sempaya Hot Springs",
+            "travel_fee_ugx": 320000,
+            "travel_classes": [
+                {
+                    "name": "Standard",
+                    "price_ugx": 320000,
+                    "includes": [
+                        "Shared transport",
+                        "Local guide",
+                        "Bottled water"
+                    ]
+                },
+                {
+                    "name": "Comfort",
+                    "price_ugx": 470000,
+                    "includes": [
+                        "Private transport",
+                        "Professional guide",
+                        "Refreshments"
+                    ]
+                },
+                {
+                    "name": "Premium",
+                    "price_ugx": 700000,
+                    "includes": [
+                        "Private 4x4 transport",
+                        "Dedicated guide",
+                        "Flexible itinerary",
+                        "Refreshments"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": 10,
+            "name": "Tooro Botanical Gardens",
+            "location": "Fort Portal City, Kabarole District, Western Uganda",
+            "category": "Botanical & Leisure",
+            "description": "Enjoy a peaceful green space for learning about plants, taking a guided walk and relaxing during a Fort Portal visit.",
+            "highlights": [
+                "Botanical walks",
+                "Plant identification",
+                "Photography",
+                "Relaxation"
+            ],
+            "is_hot": false,
+            "popularity_label": "Relaxing local stop",
+            "image": "images/places/tooro-botanical-gardens.webp",
+            "image_alt": "Image of Tooro Botanical Gardens",
+            "travel_fee_ugx": 70000,
+            "travel_classes": [
+                {
+                    "name": "Standard",
+                    "price_ugx": 70000,
+                    "includes": [
+                        "Local transport",
+                        "Visit coordination"
+                    ]
+                },
+                {
+                    "name": "Comfort",
+                    "price_ugx": 115000,
+                    "includes": [
+                        "Private transport",
+                        "Local guide",
+                        "Refreshments"
+                    ]
+                },
+                {
+                    "name": "Premium",
+                    "price_ugx": 180000,
+                    "includes": [
+                        "Private transport",
+                        "Dedicated guide",
+                        "Flexible visit",
+                        "Refreshments"
+                    ]
+                }
+            ]
+        }
+    ],
+    "upcoming_tours": [
+        {
+            "id": "western-tour-2027-01-23",
+            "title": "Queen Elizabeth Wildlife & Kazinga Channel Escape",
+            "destination": "Queen Elizabeth National Park",
+            "start_date": "2027-01-23",
+            "end_date": "2027-01-25",
+            "duration": "3 days",
+            "available_seats": 12,
+            "starting_price_ugx": 650000,
+            "class": "Comfort",
+            "image": "images/tours/queen-elizabeth-weekend.webp",
+            "image_alt": "Image of Queen Elizabeth National Park",
+            "status": "Sample schedule - confirm before booking",
+            "is_demo": true
+        },
+        {
+            "id": "western-tour-2027-02-13",
+            "title": "Bwindi Gorilla Region & Lake Bunyonyi Journey",
+            "destination": "Bwindi Impenetrable National Park and Lake Bunyonyi",
+            "start_date": "2027-02-13",
+            "end_date": "2027-02-16",
+            "duration": "4 days",
+            "available_seats": 8,
+            "starting_price_ugx": 950000,
+            "class": "Comfort",
+            "image": "images/tours/bwindi-bunyonyi-journey.webp",
+            "image_alt": "Image for Bwindi and Lake Bunyonyi tour",
+            "status": "Sample schedule - confirm before booking",
+            "is_demo": true,
+            "booking_note": "Gorilla trekking permit is not included unless explicitly stated; confirm permit availability and price."
+        },
+        {
+            "id": "western-tour-2027-03-06",
+            "title": "Fort Portal Crater Lakes & Cultural Discovery",
+            "destination": "Fort Portal, Amabere Ga Nyina Mwiru and nearby crater lakes",
+            "start_date": "2027-03-06",
+            "end_date": "2027-03-08",
+            "duration": "3 days",
+            "available_seats": 15,
+            "starting_price_ugx": 340000,
+            "class": "Comfort",
+            "image": "images/tours/fort-portal-crater-lakes.webp",
+            "image_alt": "Image for Fort Portal crater lakes tour",
+            "status": "Sample schedule - confirm before booking",
+            "is_demo": true
+        },
+        {
+            "id": "western-tour-2027-04-17",
+            "title": "Rwenzori Foothills Hiking Adventure",
+            "destination": "Rwenzori Mountains region, Kasese",
+            "start_date": "2027-04-17",
+            "end_date": "2027-04-19",
+            "duration": "3 days",
+            "available_seats": 10,
+            "starting_price_ugx": 850000,
+            "class": "Premium",
+            "image": "images/tours/rwenzori-foothills-adventure.webp",
+            "image_alt": "Image for Rwenzori foothills hiking tour",
+            "status": "Sample schedule - confirm before booking",
+            "is_demo": true
+        }
+    ],
+    "upcoming_events": [
+        {
+            "id": "western-event-2027-01-30",
+            "title": "Fort Portal Crater Lakes Day Out",
+            "event_type": "Guided nature and sightseeing event",
+            "date": "2027-01-30",
+            "time": "08:00",
+            "venue": "Fort Portal, Kabarole District",
+            "price_ugx": 85000,
+            "image": "images/events/fort-portal-crater-lakes-day.webp",
+            "image_alt": "Image for Fort Portal crater lakes day out",
+            "status": "Sample event - confirm before registration",
+            "is_demo": true
+        },
+        {
+            "id": "western-event-2027-02-20",
+            "title": "Lake Bunyonyi Canoe & Island Experience",
+            "event_type": "Lake excursion",
+            "date": "2027-02-20",
+            "time": "09:00",
+            "venue": "Lake Bunyonyi, Kabale District",
+            "price_ugx": 120000,
+            "image": "images/events/lake-bunyonyi-canoe-day.webp",
+            "image_alt": "Image for Lake Bunyonyi canoe and island experience",
+            "status": "Sample event - confirm before registration",
+            "is_demo": true
+        },
+        {
+            "id": "western-event-2027-03-13",
+            "title": "Western Uganda Culture & Food Celebration",
+            "event_type": "Cultural and food event",
+            "date": "2027-03-13",
+            "time": "10:00",
+            "venue": "Kasese, Western Uganda",
+            "price_ugx": 60000,
+            "image": "images/events/western-uganda-culture-food.webp",
+            "image_alt": "Image for Western Uganda culture and food celebration",
+            "status": "Sample event - confirm before registration",
+            "is_demo": true
+        },
+        {
+            "id": "western-event-2027-04-10",
+            "title": "Rwenzori Nature & Photography Walk",
+            "event_type": "Outdoor and photography event",
+            "date": "2027-04-10",
+            "time": "07:30",
+            "venue": "Rwenzori foothills, Kasese District",
+            "price_ugx": 95000,
+            "image": "images/events/rwenzori-photography-walk.webp",
+            "image_alt": "Image for Rwenzori nature and photography walk",
+            "status": "Sample event - confirm before registration",
+            "is_demo": true
+        }
+    ]
+}

@@ -1,4 +1,4 @@
-@media only screen and (min-width: 38rem) {
+@media (min-width: 38rem) {
     .hamburger {
         display: none;
     }
@@ -30,5 +30,36 @@
 
     .nav a {
         padding: 0.65rem 1rem;
+    }
+
+}
+
+@media (min-width: 64rem) {
+    .hero {
+        min-height: 38rem;
+        height: min(82svh, 52rem);
+    }
+
+    .hero-content {
+        padding: 5rem 2rem;
+    }
+
+    .hero-content h1 {
+        font-size: clamp(3rem, 5vw, 4.5rem);
+    }
+
+    .hero picture img {
+        object-position: center 58%;
+    }
+
+    .values-grid,
+    .destination-grid,
+    .experience-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .footer-content {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 2rem;
     }
 }
